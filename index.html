@@ -791,7 +791,7 @@
       <div class="hero-name" style="margin-left:2px;" data-text="SV">
         <span style="font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,9vw,110px);letter-spacing:8px;color:var(--green);text-shadow:0 0 30px var(--green),0 0 60px rgba(0,255,65,0.3);display:inline-block;">SV</span>
       </div>
-      <div class="hero-sub" style="margin-top:8px;">ECE Undergrad &nbsp;/&nbsp; Hardware Security &nbsp;/&nbsp; RISC-V Enthusiast</div>
+      <div class="hero-sub" style="margin-top:8px;">ECE Undergrad &nbsp;/&nbsp; Aspiring Data Analyst &nbsp;/&nbsp; Cybersecurity Minor</div>
 
       <div class="hero-terminal">
         <div class="terminal-topbar">
@@ -861,6 +861,22 @@
           </div>
         </div>
 
+        <div class="skill-card fade-in" style="--accent:var(--cyan)">
+          <div class="skill-card-head">
+            <div class="skill-icon">▤</div>
+            <div class="skill-cat">Data & Analytics</div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Relational DB Design</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">HuggingFace</span>
+            <span class="skill-tag">Feature Engineering</span>
+            <span class="skill-tag">Anomaly Detection</span>
+          </div>
+        </div>
+
         <div class="skill-card fade-in" style="--accent:var(--green)">
           <div class="skill-card-head">
             <div class="skill-icon">🔒</div>
@@ -884,6 +900,8 @@
           </div>
           <div class="skill-tags">
             <span class="skill-tag">Kali Linux</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Git</span>
             <span class="skill-tag">GitHub</span>
             <span class="skill-tag">Blender</span>
           </div>
@@ -949,6 +967,7 @@
           <ul class="timeline-desc">
             <li>Specialized in UART Peripheral Verification on the Shakti C-Class RISC-V processor.</li>
             <li>Validated hardware-software interactions involving interrupts and status registers for embedded drivers.</li>
+            <li>Extended the UART verification to a processor-facing AXI4-Lite register interface using Icarus Verilog and Cocotb.</li>
             <li>Gained deep understanding of RISC-V ISA and peripheral interfacing protocols.</li>
           </ul>
         </div>
@@ -994,13 +1013,26 @@
         <div class="project-card fade-in" style="--accent:var(--green)">
           <div class="project-type" style="color:var(--green)">Final Year Project</div>
           <div class="project-title">Autonomous AI Cyber Commander</div>
-          <div class="project-desc">Closed-loop network defence system that monitors traffic with Scapy, flags anomalies such as abnormal TCP SYN rates using threshold-based detection, and responds automatically. A Python controller updates an eBPF/XDP firewall's BPF hash-map blocklist at runtime (block / unblock / list / stats). Validated on an isolated two-VM lab with a Kali attacker and a protected host.</div>
+          <div class="project-desc">Real-time network defence system that detects, correlates and blocks 16 attack families plus zero-day anomalies. Engineers an 18-feature vector per event (packet rate, entropy, connection and login metrics) from raw sockets and Scapy, and classifies traffic with a 17-class Gaussian-Mahalanobis model with zero-day anomaly detection, trained on 4,250 samples and validated on 1,440 test samples. An IP-agnostic SHA-256 behavioral fingerprint and SQLite attack memory block repeat attacks in under 0.5 ms, with blocks enforced via eBPF/XDP. In the lab demo, the target recovered from 97% CPU / 3,850 ms to 6% CPU / 3 ms.</div>
           <div class="project-tags">
             <span class="project-tag">eBPF / XDP</span>
             <span class="project-tag">Python</span>
             <span class="project-tag">Scapy</span>
+            <span class="project-tag">Anomaly Detection</span>
+            <span class="project-tag">SQLite</span>
             <span class="project-tag">Network Security</span>
-            <span class="project-tag">Kali Linux</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" style="--accent:var(--cyan)">
+          <div class="project-type" style="color:var(--cyan)">Machine Learning Project</div>
+          <div class="project-title">AI-Powered Phishing Detection Tool</div>
+          <div class="project-desc">Developed a tool that processes email text data and classifies phishing using Scikit-learn and HuggingFace models. Integrated the Gmail API to retrieve email data for automated analysis.</div>
+          <div class="project-tags">
+            <span class="project-tag">Scikit-learn</span>
+            <span class="project-tag">HuggingFace</span>
+            <span class="project-tag">Gmail API</span>
+            <span class="project-tag">Phishing Detection</span>
           </div>
         </div>
 
@@ -1138,6 +1170,14 @@
             <div class="cert-name">Advanced Cybersecurity Program</div>
             <div class="cert-issuer">IBM × Corizo Edtech</div>
             <div class="cert-year">CURRENT ENROLLMENT // 2026</div>
+          </div>
+        </div>
+        <div class="cert-card fade-in">
+          <div class="cert-icon">▤</div>
+          <div>
+            <div class="cert-name">SQL &amp; Database Fundamentals</div>
+            <div class="cert-issuer">Self-Study — Relational Design, Constraints, Data Integrity</div>
+            <div class="cert-year">IN PROGRESS // 2026</div>
           </div>
         </div>
         <div class="cert-card fade-in">
@@ -1400,11 +1440,13 @@ function startHeroTyping(){
   const lines = [
     'B.E. ECE @ Anna University (CEG), CGPA: 8.25/10',
     'Minor in Cybersecurity (CSE Dept)',
-    'Final Year Project: Autonomous AI Cyber Commander (eBPF/XDP)',
+    'Final Year Project: Autonomous AI Cyber Commander (eBPF/XDP + ML)',
+    'SQL & Database Fundamentals — Self-Study',
+    'Project: AI-Powered Phishing Detection (Scikit-learn · HuggingFace)',
     'RISC-V Peripheral Verification — IIT Madras Shakti',
     'Team Lead: NVIDIA Mentorship — Cache Tapeout',
     'Research Published: Hardware Security',
-    'Interests: Hardware Security · IoT Vulns · Net Protocols',
+    'Interests: Data Analytics · SQL · Network Security · Hardware Security',
   ];
   const el = document.getElementById('typing-output');
   let lineIdx = 0, charIdx = 0, deleting = false, pauseTick = 0;
@@ -1452,15 +1494,16 @@ function startHeroTyping(){
     whoami: () => [
       {c:'sys', t:'── IDENTITY REPORT ──────────────────'},
       {c:'out', t:'Name    : Jayaprasath SV'},
-      {c:'out', t:'Role    : ECE Undergrad + Cybersecurity Minor'},
+      {c:'out', t:'Role    : ECE Undergrad + Cybersecurity Minor | Aspiring Data Analyst'},
       {c:'out', t:'College : Anna University (CEG), Chennai'},
       {c:'out', t:'CGPA    : 8.25 / 10.0'},
-      {c:'out', t:'Focus   : Hardware Security, RISC-V, IoT'},
+      {c:'out', t:'Focus   : Data Analytics, SQL, Network & Hardware Security'},
       {c:'info', t:'Status  : ONLINE & SEEKING OPPORTUNITIES'},
     ],
     skills: () => [
       {c:'sys', t:'── SKILL MODULES ────────────────────'},
       {c:'out', t:'[LANG]   C / C++ / Python / Verilog'},
+      {c:'out', t:'[DATA]   SQL · SQLite · Scikit-learn · HuggingFace'},
       {c:'out', t:'[EDA]    MATLAB · LTspice · Cadence · HFSS'},
       {c:'out', t:'[HW]     RISC-V · UART/I2C/SPI · Cache SoC'},
       {c:'out', t:'[SEC]    Ethical Hacking · Network Security · eBPF/XDP'},
